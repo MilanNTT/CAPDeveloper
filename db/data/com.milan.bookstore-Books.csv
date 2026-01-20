@@ -1,0 +1,8 @@
+ID,title,author_ID,genre,publisedAt,pages,price,createdAt,createdBy,modifiedAt,modifiedBy
+11126927-ad2e-4587-a60d-94f2b2c2ca29,Ako na to I.,48093633-5620-41cc-a350-6dc8b8a98243,Naucna Literatura,2023-09-16,239,10.05,2018-03-11T23:00:00.000Z,createdBy.6mhlb@example.org,2002-12-19T23:00:00.000Z,modifiedBy.6mhlb@example.org
+11126928-63e7-4179-a9cb-59454703cbe6,Programujeme v Jazyku C,48093633-5620-41cc-a350-6dc8b8a98243,IT,2013-07-19,358,25.80,2009-03-30T23:00:00.000Z,createdBy.6mhlc@example.com,2021-06-17T23:00:00.000Z,modifiedBy.6mhlc@example.com
+11126929-f651-4df7-ad41-5937dc074649,Java jednoducho,33218892-13ca-4d07-ac26-9c9e961985d7,IT,2013-09-25,905,39.95,2003-06-04T23:00:00.000Z,createdBy.6mhld@example.org,2001-07-20T23:00:00.000Z,modifiedBy.6mhld@example.net
+11126930-1cb5-482a-a1a1-7f55c2505030,Python jednoducho,33218892-13ca-4d07-ac26-9c9e961985d7,IT,2008-08-07,510,29.95,2022-10-25T23:00:00.000Z,createdBy.6mhle@example.org,2004-05-02T23:00:00.000Z,modifiedBy.6mhle@example.net
+11126931-0823-4670-bebd-d1786bd3970b,Windows W11,33218903-657d-4f6f-b166-9d4afac2b32c,IT,2004-07-03,392,15.80,2010-02-05T23:00:00.000Z,createdBy.6mhlf@example.com,2003-01-03T23:00:00.000Z,modifiedBy.6mhlf@example.com
+11126932-b1ab-4411-b721-7000dbe3ee96,Linux ABC.,33218903-657d-4f6f-b166-9d4afac2b32c,IT,2012-01-21,879,22.05,2015-09-12T23:00:00.000Z,createdBy.6mhlg@example.com,2011-11-05T23:00:00.000Z,modifiedBy.6mhlg@example.net
+11126933-286c-4d54-85af-c9afc4d81dd5,Ako na to II.,33218912-3b59-42a0-917f-9ceb1382851a,Naucna Literatura,2010-07-15,239,18.45,2014-09-30T23:00:00.000Z,createdBy.6mhlh@example.net,2002-12-16T23:00:00.000Z,modifiedBy.6mhlh@example.org
