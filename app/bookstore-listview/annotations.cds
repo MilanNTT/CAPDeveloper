@@ -5,27 +5,22 @@ annotate service.Books with @(
         Data : [
             {
                 $Type : 'UI.DataField',
-                Label : 'title',
-                Value : title,
-            },
-            {
-                $Type : 'UI.DataField',
-                Label : 'genre',
+                Label : 'Genre',
                 Value : genre,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'publisedAt',
-                Value : publisedAt,
-            },
-            {
-                $Type : 'UI.DataField',
-                Label : 'pages',
+                Label : 'Pages',
                 Value : pages,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'price',
+                Label : 'Published At',
+                Value : publisedAt,
+            },
+            {
+                $Type : 'UI.DataField',
+                Label : 'Price',
                 Value : price,
             },
         ],
@@ -36,6 +31,12 @@ annotate service.Books with @(
             ID : 'GeneratedFacet1',
             Label : 'General Information',
             Target : '@UI.FieldGroup#GeneratedGroup',
+        },
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : 'Administrative Information',
+            ID : 'AdministrativeInformation',
+            Target : '@UI.FieldGroup#AdministrativeInformation',
         },
     ],
     UI.LineItem : [
@@ -51,11 +52,6 @@ annotate service.Books with @(
         },
         {
             $Type : 'UI.DataField',
-            Label : 'Publised At',
-            Value : publisedAt,
-        },
-        {
-            $Type : 'UI.DataField',
             Label : 'Pages',
             Value : pages,
         },
@@ -66,6 +62,11 @@ annotate service.Books with @(
         },
         {
             $Type : 'UI.DataField',
+            Label : 'Publised At',
+            Value : publisedAt,
+        },
+        {
+            $Type : 'UI.DataField',
             Value : createdAt,
         },
     ],
@@ -73,6 +74,40 @@ annotate service.Books with @(
         title,
         genre,
     ],
+    UI.HeaderInfo : {
+        TypeName : 'Book',
+        TypeNamePlural : 'Books',
+        Title : {
+            $Type : 'UI.DataField',
+            Value : title,
+        },
+        Description : {
+            $Type : 'UI.DataField',
+            Value : genre,
+        },
+        TypeImageUrl : 'sap-icon://education',
+    },
+    UI.FieldGroup #AdministrativeInformation : {
+        $Type : 'UI.FieldGroupType',
+        Data : [
+            {
+                $Type : 'UI.DataField',
+                Value : createdAt,
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : createdBy,
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : modifiedAt,
+            },
+            {
+                $Type : 'UI.DataField',
+                Value : modifiedBy,
+            },
+        ],
+    },
 );
 
 annotate service.Books with {
@@ -94,10 +129,10 @@ annotate service.Books with {
 };
 
 annotate service.Books with {
-    title @Common.Label : 'title'
+    title @Common.Label : 'Book Title'
 };
 
 annotate service.Books with {
-    genre @Common.Label : 'genre'
+    genre @Common.Label : 'Genre'
 };
 
