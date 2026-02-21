@@ -64,10 +64,22 @@ annotate service.Books with @(
             $Type : 'UI.DataField',
             Value : createdAt,
         },
+        {
+            $Type : 'UI.DataField',
+            Value : stock,
+            Label : 'stock',
+        },
+        {
+            $Type : 'UI.DataField',
+            Value : status_code,
+            Label : 'Book Status',
+            Criticality : status.criticality,
+        },
     ],
     UI.SelectionFields : [
         title,
         genre,
+        status_code,
     ],
     UI.HeaderInfo : {
         TypeName : 'Book',
@@ -129,5 +141,23 @@ annotate service.Books with {
 
 annotate service.Books with {
     genre @Common.Label : 'Genre'
+};
+
+annotate service.Books with {
+    status @(
+        Common.Label : 'status_code',
+        Common.ValueList : {
+            $Type : 'Common.ValueListType',
+            CollectionPath : 'BookStatus',
+            Parameters : [
+                {
+                    $Type : 'Common.ValueListParameterInOut',
+                    LocalDataProperty : status_code,
+                    ValueListProperty : 'code',
+                },
+            ],
+        },
+        Common.ValueListWithFixedValues : true,
+    )
 };
 
