@@ -5,11 +5,6 @@ annotate service.Books with @(
         Data : [
             {
                 $Type : 'UI.DataField',
-                Label : 'Genre',
-                Value : genre,
-            },
-            {
-                $Type : 'UI.DataField',
                 Label : 'Pages',
                 Value : pages,
             },
